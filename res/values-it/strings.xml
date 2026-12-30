@@ -1,0 +1,31 @@
+<resources>
+    <string name="lang">it</string>
+    <string name="weekdays">LMMGVSD</string>
+    <string name="app">Calendario a punti</string>
+    <string name="clock">Orologio a punti</string>
+    <string name="today">Torna al mese corrente</string>
+    <string name="prev">Mese precedente</string>
+    <string name="next">Mese successivo</string>
+    <string name="add">Nuovo evento</string>
+    <string name="open">Apri il calendario</string>
+    <string name="untitled">(Senza titolo)</string>
+    <string name="tap_to_allow">Tocca per consentire l\'accesso</string>
+    <string name="preview">Anteprima del calendario</string>
+    <string name="allow">Consenti l\'accesso al calendario</string>
+    <string name="calendar">Calendario</string>
+    <string name="panel">Pannello</string>
+    <string name="accent">Accento</string>
+    <string name="grey_orange">Grigio e arancio</string>
+    <string name="grey_yellow">Grigio e giallo</string>
+    <string name="black_red">Nero e rosso</string>
+    <string name="events">Impegni di questo mese e dei prossimi due</string>
+    <string name="match_accent">In tinta con l\'accento</string>
+    <string name="original_colours">Colori originali</string>
+    <string name="colour_code">Codice colore</string>
+    <string name="hue">Tinta</string>
+    <string name="saturation">Saturazione</string>
+    <string name="brightness">Luminosità</string>
+    <string name="use">Usa</string>
+    <string name="cancel">Annulla</string>
+    <string name="bad_code">Scrivi un codice come #FF7A1A</string>
+</resources>

@@ -1,0 +1,6 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="250dp" android:minHeight="280dp" android:targetCellWidth="4" android:targetCellHeight="4"
+    android:minResizeWidth="220dp" android:minResizeHeight="240dp" android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="1800000" android:initialLayout="@layout/widget"
+    android:configure="local.dotcalendar.Settings"
+    android:widgetFeatures="reconfigurable|configuration_optional" android:widgetCategory="home_screen" />

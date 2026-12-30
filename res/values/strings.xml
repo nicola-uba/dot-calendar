@@ -1,0 +1,32 @@
+<resources>
+    <!-- The language the calendar is drawn in, so that it always matches the texts below. -->
+    <string name="lang">en</string>
+    <string name="weekdays">MTWTFSS</string>
+    <string name="app">Dot Calendar</string>
+    <string name="clock">Dot Clock</string>
+    <string name="today">Back to the current month</string>
+    <string name="prev">Previous month</string>
+    <string name="next">Next month</string>
+    <string name="add">New event</string>
+    <string name="open">Open the calendar</string>
+    <string name="untitled">(No title)</string>
+    <string name="tap_to_allow">Tap to allow access</string>
+    <string name="preview">Calendar preview</string>
+    <string name="allow">Allow calendar access</string>
+    <string name="calendar">Calendar</string>
+    <string name="panel">Panel</string>
+    <string name="accent">Accent</string>
+    <string name="grey_orange">Grey and orange</string>
+    <string name="grey_yellow">Grey and yellow</string>
+    <string name="black_red">Black and red</string>
+    <string name="events">Events this month and the next two</string>
+    <string name="match_accent">Match the accent</string>
+    <string name="original_colours">Original colours</string>
+    <string name="colour_code">Colour code</string>
+    <string name="hue">Hue</string>
+    <string name="saturation">Saturation</string>
+    <string name="brightness">Brightness</string>
+    <string name="use">Use</string>
+    <string name="cancel">Cancel</string>
+    <string name="bad_code">Enter a code like #FF7A1A</string>
+</resources>

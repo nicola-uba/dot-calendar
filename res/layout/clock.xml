@@ -1,0 +1,23 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+    android:gravity="center" android:background="@drawable/panel" android:backgroundTint="#171717">
+    <!-- Widgets cannot use their own fonts: a panel-coloured grid of holes over the digits makes them dotted. -->
+    <FrameLayout android:layout_width="match_parent" android:layout_height="124dp">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center">
+            <TextClock android:id="@+id/hours" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:format12Hour="HH" android:format24Hour="HH" android:textStyle="bold"
+                android:includeFontPadding="false" android:textSize="112dp" android:textColor="#FFFFFF" />
+            <TextView android:id="@+id/colon" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text=":" android:textStyle="bold" android:importantForAccessibility="no"
+                android:includeFontPadding="false" android:textSize="112dp" android:textColor="#FF7A1A" />
+            <TextClock android:id="@+id/minutes" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:format12Hour="mm" android:format24Hour="mm" android:textStyle="bold"
+                android:includeFontPadding="false" android:textSize="112dp" android:textColor="#FFFFFF" />
+        </LinearLayout>
+        <ImageView android:id="@+id/holes" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:background="@drawable/holes" android:backgroundTint="#171717" android:importantForAccessibility="no" />
+    </FrameLayout>
+    <TextClock android:id="@+id/date" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:format12Hour="EEEE d MMMM" android:format24Hour="EEEE d MMMM"
+        android:textSize="18dp" android:textColor="#FFFFFF" />
+</LinearLayout>
